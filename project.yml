@@ -1,0 +1,48 @@
+name: StashBar
+options:
+  minimumXcodeGenVersion: 2.38.0
+  deploymentTarget:
+    macOS: '14.0'
+configs:
+  Debug: debug
+  Release: release
+settings:
+  base:
+    SWIFT_VERSION: 6.0
+    PRODUCT_BUNDLE_IDENTIFIER: com.zjy4fun.StashBar
+    MARKETING_VERSION: 0.1.0
+    CURRENT_PROJECT_VERSION: 1
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_CFBundleDisplayName: StashBar
+    INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.productivity
+    INFOPLIST_KEY_LSUIElement: YES
+    CODE_SIGN_STYLE: Automatic
+packages: {}
+targets:
+  StashBar:
+    type: application
+    platform: macOS
+    sources:
+      - path: StashBar
+        excludes:
+          - Assets.xcassets/AppIcon.appiconset/README.md
+    resources:
+      - path: StashBar/Assets.xcassets
+    settings:
+      base:
+        PRODUCT_NAME: StashBar
+    scheme:
+      gatherCoverageData: false
+      testTargets:
+        - StashBarTests
+  StashBarTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: StashBarTests
+    dependencies:
+      - target: StashBar
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.zjy4fun.StashBarTests

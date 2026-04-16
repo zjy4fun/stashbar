@@ -1,0 +1,486 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3411185F9F849D75AE3DF034 /* StashRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71579E086A5B1C0A8A6A5DB6 /* StashRepository.swift */; };
+		47F83DE230F8C9ECE085E3E0 /* StashDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 767E675578B418B6DFB62C83 /* StashDraft.swift */; };
+		50CF978FA3011901FCF7535A /* StashBarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32F78C8D6BBE9CA4D4114B3C /* StashBarApp.swift */; };
+		8AEDB8A5BB79FF5E101D5C89 /* StashItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92513045486BB02F435C167B /* StashItem.swift */; };
+		8DB772A3331B48BA54761E44 /* ComposerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8903829E9195393E6903BFC2 /* ComposerView.swift */; };
+		96D3DA0E7CD8C46902EAEC36 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BB4CD8015F00CB2AE1F4FFB /* ContentView.swift */; };
+		AC2F86C2330D6D19C7B8748D /* StashStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81D5665AFA2610B4FA49EAD4 /* StashStore.swift */; };
+		C25224D158095B60E1128219 /* ItemListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF55EABA3A58D599C689C145 /* ItemListView.swift */; };
+		EBE6D12F9287BB807F09CA35 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 82936FEE22F253F92A44DDBF /* Assets.xcassets */; };
+		EF9DFEBE98AD43E0E6FAE9F4 /* ItemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 874C7B34B1277C5ECEDD952D /* ItemDetailView.swift */; };
+		FA629B632D92A1801DD6AD2B /* StashRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43AF7A4B7B0BA12A2B1812B5 /* StashRepositoryTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DEDCF09E8054EFC03D48381F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E58391121D94E842D2A9AA32 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CB7302D19C9B20736DC63071;
+			remoteInfo = StashBar;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		26597B0C00CC93226E791248 /* StashBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StashBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		32F78C8D6BBE9CA4D4114B3C /* StashBarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StashBarApp.swift; sourceTree = "<group>"; };
+		43AF7A4B7B0BA12A2B1812B5 /* StashRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StashRepositoryTests.swift; sourceTree = "<group>"; };
+		65B3C3292DFFE6A5F8525956 /* StashBarTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StashBarTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		71579E086A5B1C0A8A6A5DB6 /* StashRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StashRepository.swift; sourceTree = "<group>"; };
+		767E675578B418B6DFB62C83 /* StashDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StashDraft.swift; sourceTree = "<group>"; };
+		81D5665AFA2610B4FA49EAD4 /* StashStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StashStore.swift; sourceTree = "<group>"; };
+		82936FEE22F253F92A44DDBF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		874C7B34B1277C5ECEDD952D /* ItemDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemDetailView.swift; sourceTree = "<group>"; };
+		8903829E9195393E6903BFC2 /* ComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerView.swift; sourceTree = "<group>"; };
+		8BB4CD8015F00CB2AE1F4FFB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		92513045486BB02F435C167B /* StashItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StashItem.swift; sourceTree = "<group>"; };
+		AF55EABA3A58D599C689C145 /* ItemListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemListView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1E2ED062FEE48CE350F6A63A /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				81D5665AFA2610B4FA49EAD4 /* StashStore.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		2ACD79455A2803A6397F4666 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				767E675578B418B6DFB62C83 /* StashDraft.swift */,
+				92513045486BB02F435C167B /* StashItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		35A711EB3C02BE1F059B0D8D /* StashBarTests */ = {
+			isa = PBXGroup;
+			children = (
+				43AF7A4B7B0BA12A2B1812B5 /* StashRepositoryTests.swift */,
+			);
+			path = StashBarTests;
+			sourceTree = "<group>";
+		};
+		5C5CD9836B28BFF65909FAAB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				32F78C8D6BBE9CA4D4114B3C /* StashBarApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		75211793DFBD4F9DA22AC72B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8903829E9195393E6903BFC2 /* ComposerView.swift */,
+				8BB4CD8015F00CB2AE1F4FFB /* ContentView.swift */,
+				874C7B34B1277C5ECEDD952D /* ItemDetailView.swift */,
+				AF55EABA3A58D599C689C145 /* ItemListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		96D2B3EC57E3EDAD0DE9F2A7 /* StashBar */ = {
+			isa = PBXGroup;
+			children = (
+				82936FEE22F253F92A44DDBF /* Assets.xcassets */,
+				5C5CD9836B28BFF65909FAAB /* App */,
+				2ACD79455A2803A6397F4666 /* Models */,
+				FC051ADBB92D933C48B465D0 /* Persistence */,
+				1E2ED062FEE48CE350F6A63A /* ViewModels */,
+				75211793DFBD4F9DA22AC72B /* Views */,
+			);
+			path = StashBar;
+			sourceTree = "<group>";
+		};
+		9815E9A3EBDFCF8C3E2BC20C = {
+			isa = PBXGroup;
+			children = (
+				96D2B3EC57E3EDAD0DE9F2A7 /* StashBar */,
+				35A711EB3C02BE1F059B0D8D /* StashBarTests */,
+				D0669E4B55574A3F44866EAE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D0669E4B55574A3F44866EAE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				26597B0C00CC93226E791248 /* StashBar.app */,
+				65B3C3292DFFE6A5F8525956 /* StashBarTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FC051ADBB92D933C48B465D0 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				71579E086A5B1C0A8A6A5DB6 /* StashRepository.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B34894DA197299352B295809 /* StashBarTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1916A816F571FA54E5496F3 /* Build configuration list for PBXNativeTarget "StashBarTests" */;
+			buildPhases = (
+				95C00744223219ADEC752D3D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				87F4EB027FDC0A7710CC376B /* PBXTargetDependency */,
+			);
+			name = StashBarTests;
+			packageProductDependencies = (
+			);
+			productName = StashBarTests;
+			productReference = 65B3C3292DFFE6A5F8525956 /* StashBarTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CB7302D19C9B20736DC63071 /* StashBar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0EECFD57A28EA89703C9A1E /* Build configuration list for PBXNativeTarget "StashBar" */;
+			buildPhases = (
+				3D78C838A0D432F0B61E3419 /* Sources */,
+				49A27C8CC79DF3B29F4CADD6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StashBar;
+			packageProductDependencies = (
+			);
+			productName = StashBar;
+			productReference = 26597B0C00CC93226E791248 /* StashBar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E58391121D94E842D2A9AA32 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					B34894DA197299352B295809 = {
+						ProvisioningStyle = Automatic;
+					};
+					CB7302D19C9B20736DC63071 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 694345166A42B46AE5107FEE /* Build configuration list for PBXProject "StashBar" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9815E9A3EBDFCF8C3E2BC20C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D0669E4B55574A3F44866EAE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CB7302D19C9B20736DC63071 /* StashBar */,
+				B34894DA197299352B295809 /* StashBarTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		49A27C8CC79DF3B29F4CADD6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBE6D12F9287BB807F09CA35 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3D78C838A0D432F0B61E3419 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DB772A3331B48BA54761E44 /* ComposerView.swift in Sources */,
+				96D3DA0E7CD8C46902EAEC36 /* ContentView.swift in Sources */,
+				EF9DFEBE98AD43E0E6FAE9F4 /* ItemDetailView.swift in Sources */,
+				C25224D158095B60E1128219 /* ItemListView.swift in Sources */,
+				50CF978FA3011901FCF7535A /* StashBarApp.swift in Sources */,
+				47F83DE230F8C9ECE085E3E0 /* StashDraft.swift in Sources */,
+				8AEDB8A5BB79FF5E101D5C89 /* StashItem.swift in Sources */,
+				3411185F9F849D75AE3DF034 /* StashRepository.swift in Sources */,
+				AC2F86C2330D6D19C7B8748D /* StashStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		95C00744223219ADEC752D3D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA629B632D92A1801DD6AD2B /* StashRepositoryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		87F4EB027FDC0A7710CC376B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CB7302D19C9B20736DC63071 /* StashBar */;
+			targetProxy = DEDCF09E8054EFC03D48381F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1EDE6C139C5FF5FDF3080DEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = StashBar;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_LSUIElement = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zjy4fun.StashBar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		6BB156E4CF8CE3D11BAC3789 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = StashBar;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		9F844BDEE6CE1639705AAF89 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_NAME = StashBar;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		C29881388CCB2F053A6DE31A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zjy4fun.StashBarTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StashBar.app/Contents/MacOS/StashBar";
+			};
+			name = Debug;
+		};
+		C4BCCFE6CB45BE7A20C34D3E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = StashBar;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_LSUIElement = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zjy4fun.StashBar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		D2CE44DF4EBEF1AE90AEA979 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zjy4fun.StashBarTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StashBar.app/Contents/MacOS/StashBar";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		694345166A42B46AE5107FEE /* Build configuration list for PBXProject "StashBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4BCCFE6CB45BE7A20C34D3E /* Debug */,
+				1EDE6C139C5FF5FDF3080DEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A0EECFD57A28EA89703C9A1E /* Build configuration list for PBXNativeTarget "StashBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6BB156E4CF8CE3D11BAC3789 /* Debug */,
+				9F844BDEE6CE1639705AAF89 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D1916A816F571FA54E5496F3 /* Build configuration list for PBXNativeTarget "StashBarTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C29881388CCB2F053A6DE31A /* Debug */,
+				D2CE44DF4EBEF1AE90AEA979 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E58391121D94E842D2A9AA32 /* Project object */;
+}
