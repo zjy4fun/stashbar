@@ -77,6 +77,16 @@ struct ComposerView: View {
                     Label("Add Images", systemImage: "photo.on.rectangle")
                 }
 
+                Toggle("Launch at Login", isOn: Binding(
+                    get: { store.launchAtLoginEnabled },
+                    set: { newValue in
+                        try? store.setLaunchAtLoginEnabled(newValue)
+                    }
+                ))
+                .toggleStyle(.switch)
+                .controlSize(.small)
+                .fixedSize()
+
                 Button("Clear") {
                     store.draft.reset()
                 }

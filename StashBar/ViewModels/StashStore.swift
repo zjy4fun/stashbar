@@ -16,11 +16,18 @@ final class StashStore: ObservableObject {
     @Published var scope: Scope = .active
     @Published var draft = StashDraft()
     @Published var errorMessage: String?
+    @Published private(set) var launchAtLoginEnabled: Bool
 
     private let repository: StashRepository
+    private let launchAtLoginController: LaunchAtLoginControlling
 
-    init(repository: StashRepository = StashRepository()) {
+    init(
+        repository: StashRepository = StashRepository(),
+        launchAtLoginController: LaunchAtLoginControlling = LaunchAtLoginController()
+    ) {
         self.repository = repository
+        self.launchAtLoginController = launchAtLoginController
+        self.launchAtLoginEnabled = launchAtLoginController.isEnabled
         load()
     }
 
@@ -144,6 +151,16 @@ final class StashStore: ObservableObject {
     func open(_ link: String) {
         guard let url = URL(string: link) else { return }
         NSWorkspace.shared.open(url)
+    }
+
+    func setLaunchAtLoginEnabled(_ enabled: Bool) throws {
+        do {
+            try launchAtLoginController.setEnabled(enabled)
+            launchAtLoginEnabled = launchAtLoginController.isEnabled
+        } catch {
+            errorMessage = error.localizedDescription
+            throw error
+        }
     }
 
     private func replace(_ item: StashItem) {
